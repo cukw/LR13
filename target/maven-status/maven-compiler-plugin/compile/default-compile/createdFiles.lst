@@ -1,0 +1,6 @@
+com\saucedemo\pages\CheckoutPage.class
+com\saucedemo\pages\BasePage.class
+com\saucedemo\pages\LoginPage.class
+com\saucedemo\pages\InventoryPage.class
+com\lr12\tests\Main.class
+com\saucedemo\pages\CartPage.class
